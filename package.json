@@ -20,7 +20,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/harvic3/nodetskeleton"
+    "url": "https://github.com/medevorg/nodetskeleton"
   },
   "keywords": [
     "node",
@@ -38,7 +38,7 @@
     "url": "https://www.buymeacoffee.com/vickodev"
   },
   "license": "BSD 3-Clause",
-  "homepage": "https://github.com/harvic3/nodetskeleton/blob/master/README.md",
+  "homepage": "https://github.com/medevorg/nodetskeleton/blob/master/README.md",
   "engines": {
     "node": ">=20",
     "npm": ">=10"
