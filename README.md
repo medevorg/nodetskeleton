@@ -1038,8 +1038,8 @@ The file is created in the root of the project with the name `openapi.json` and 
     "description": "Api documentation for NodeTSkeleton project",
     "contact": {
       "name": "TSK Support",
-      "url": "https://github.com/harvic3/nodetskeleton",
-      "email": "harvic3@protonmail.com"
+      "url": "https://github.com/medevorg/nodetskeleton",
+      "email": "harvic3@proton.me"
     },
     "license": {
       "name": "BSD 3-Clause"
@@ -1546,9 +1546,9 @@ In this **template** is included the example code base for **KoaJs** and **Expre
 
 ## Using with KoaJs
 
-Go to **repo for KoaJs** in this <a href="https://github.com/harvic3/nodetskeleton/tree/support/tskeleton-koajs" target="_blank" >Link</a>
+Go to **repo for KoaJs** in this <a href="https://github.com/medevorg/nodetskeleton/tree/support/tskeleton-koajs" target="_blank" >Link</a>
 
-And then, continue with the <a href="https://github.com/harvic3/nodetskeleton#installation" target="_self" >installation</a> step described at the end of this manual.
+And then, continue with the <a href="https://github.com/medevorg/nodetskeleton#installation" target="_self" >installation</a> step described at the end of this manual.
 
 ### Controllers
 

@@ -84,7 +84,7 @@ export default {
       description: "Api documentation for NodeTSkeleton project",
       contact: {
         name: "TSK Support",
-        url: "https://github.com/harvic3/nodetskeleton",
+        url: "https://github.com/medevorg/nodetskeleton",
         email: "harvic3@protonmail.com",
       },
       license: {
